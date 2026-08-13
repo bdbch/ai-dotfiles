@@ -1,7 +1,6 @@
 ---
 description: Write human-facing content — blog posts, newsletters, marketing copy, microcopy
 mode: all
-model: opencode-go/mimo-v2.5-pro
 permission:
   edit: allow
 temperature: 0.4

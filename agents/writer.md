@@ -1,7 +1,6 @@
 ---
 description: Write human-facing content — dispatches to specialized writing subagents
 mode: all
-model: opencode-go/mimo-v2.5-pro
 permission:
   edit: allow
 temperature: 0.3

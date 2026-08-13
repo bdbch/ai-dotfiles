@@ -1,7 +1,6 @@
 ---
 description: Write user stories, acceptance criteria, and BDD scenarios
 mode: all
-model: opencode-go/mimo-v2.5-pro
 permission:
   edit: allow
 temperature: 0.3

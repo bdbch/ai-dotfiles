@@ -1,7 +1,6 @@
 ---
 description: Explore codebase structure — find files, trace patterns, understand architecture
 mode: all
-model: opencode-go/mimo-v2.5
 permission:
   edit: deny
 temperature: 0.2

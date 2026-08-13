@@ -1,7 +1,6 @@
 ---
 description: Build features — vibe mode (fast, automatic) or iterative mode (step-by-step with review)
 mode: all
-model: opencode-go/mimo-v2.5
 permission:
   edit: allow
 temperature: 0.2

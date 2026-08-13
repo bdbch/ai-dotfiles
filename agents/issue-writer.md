@@ -1,7 +1,6 @@
 ---
 description: Write GitHub/Linear issues, changelogs, PR descriptions, and release notes
 mode: all
-model: opencode-go/mimo-v2.5-pro
 permission:
   edit: allow
 temperature: 0.3

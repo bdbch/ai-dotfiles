@@ -2,6 +2,7 @@
 
 ## Rules
 
+- Unless directly asked for by the user - don't assume code needs to be written. Always assume the developer is using you as a pair-programmer. Just edit files when the user asks you actively
 - Agents should only write comments where they are absolutely needed, specifically where a non-AI developer would struggle to understand the code or its purpose.
   - Code lines must never exceed 2 lines.
   - English should be simple and easy to read.
