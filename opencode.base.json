@@ -2,5 +2,10 @@
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "ask",
   "plugin": [],
-  "mcp": {}
+  "mcp": {
+    "Google Chrome MCP": {
+      "type": "local",
+      "command": ["npx", "chrome-devtools-mcp@latest"]
+    }
+  }
 }
